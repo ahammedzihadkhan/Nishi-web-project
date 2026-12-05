@@ -1,0 +1,13 @@
+{
+    "files.exclude": {
+        "**/.git": true,
+        "**/.svn": true,
+        "**/.hg": true,
+        "**/.DS_Store": true,
+        "**/Thumbs.db": true,
+        "**/c:\\Users\\zihad\\Downloads\\Programs\\ataullah sir\\report\\report.aux": true,
+        "**/c:\\Users\\zihad\\Downloads\\Programs\\ataullah sir\\report\\report.log": true,
+        "**/c:\\Users\\zihad\\Downloads\\Programs\\ataullah sir\\report\\report.gz": true,
+        "**/c:\\Users\\zihad\\Downloads\\Programs\\ataullah sir\\report\\report.out": true
+    }
+}
